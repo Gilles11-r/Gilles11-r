@@ -1,4 +1,4 @@
-<!-- Bannière Canva : exporte-la en PNG (1500 x 500 px conseillé) et place-la dans assets/banner.png -->
+<!-- Bannière Canva : exporte-la en PNG (1500 x 500 px) et place-la dans assets/banner.png -->
 <p align="center">
   <img src="./assets/banner.png" alt="Bannière de Gilles-Prosper HEDEKA" width="100%">
 </p>
@@ -7,14 +7,14 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Étudiant+en+Génie+Logiciel+🎓;Développeur+Web+Fullstack+💻;Graphic+Designer+🎨" alt="Typing SVG">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Étudiant+en+Génie+Logiciel+🎓;Développeur+Web+💻;Graphic+Designer+🎨" alt="Typing SVG">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/prosper-hedeka"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:gilleshedeka@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://gilles11-r.github.io/My_Portfolio_supabase/"><img src="https://img.shields.io/badge/Portfolio-2E9EF7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/gilles-prosper-hedeka-3077b2367"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:TON_EMAIL@exemple.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/Gilles11-r/My_Portofolio"><img src="https://img.shields.io/badge/Portfolio-2E9EF7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
 </p>
 
 ---
@@ -27,50 +27,47 @@ Je suis **HEDEKA Koffi Gilles-Prosper**, étudiant en génie logiciel à l'**Éc
 
 - 📍 Lomé, Togo 🇹🇬
 - 🎓 École Polytechnique de Lomé, Génie Logiciel
-- 🔭 Je travaille actuellement sur : le développement web fullstack
-- 🌱 J'apprends : React.js, Java, Prompt Engineering
+- 🔭 En ce moment : développement web, Java et bases de données
+- 🌱 J'apprends : React.js, JPA, modélisation UML / Merise
 - 🤝 Communautés : Tech Campus Club UL · Togo Code Run · GDG on Campus
-- 💬 Parlons de : web, bases de données, design, projets étudiants
 
 ---
 
 ## 🛠️ Stack technique
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,c,java,react&theme=dark" alt="Langages et frameworks"><br>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,figma&theme=dark" alt="Bases de données et outils">
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,python,c,php,react&theme=dark" alt="Langages et frameworks"><br>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,linux,git,github,vscode,figma&theme=dark" alt="Bases de données et outils">
 </p>
+
+**Aussi :** SQL · Oracle · UML · Merise · XML (DTD, XSD) · Canva
 
 ---
 
-## 🚀 Projets phares
+## 🚀 Projets
 
-| Projet | Description | Stack | Liens |
-| --- | --- | --- | --- |
-| **GoPrint** | Extension Chrome pour optimiser vos impressions web | JavaScript · HTML5 · CSS3 · Chrome API | [Code](https://github.com/Godwin-creator/GoPrint) |
-| **PAC, Power Assistant Chatbot** | Interface web de diagnostic des pannes d'alimentation électrique (projet d'équipe, 5 développeurs) | JavaScript · HTML5 · CSS3 · Chart.js | [Démo](https://godwin-creator.github.io/PAC/) · [Code](https://github.com/Godwin-creator/PAC) |
-| **Neon Survival** | Jeu de survie minimaliste, prototype réalisé en 60 minutes avec Cursor AI | TypeScript · Node.js · Gemini AI | [Code](https://github.com/Gilles11-r/NOM_DU_DEPOT) |
+| Projet | Description | Technologies |
+| --- | --- | --- |
+| [**My_Portofolio**](https://github.com/Gilles11-r/My_Portofolio) | Mon site portfolio personnel | HTML · CSS · JavaScript |
+| [**Algoritmme_Merge_sort**](https://github.com/Gilles11-r/Algoritmme_Merge_sort) | Implémentation du tri fusion (Merge Sort), algorithme basé sur la stratégie « diviser pour régner » | JavaScript |
+| [**Calculatrice_JS**](https://github.com/Gilles11-r/Calculatrice_JS) | Calculatrice web interactive | HTML · CSS · JavaScript |
+| [**Resto**](https://github.com/Gilles11-r/Resto) | Projet web autour d'un restaurant | HTML · CSS |
+| [**boutique**](https://github.com/Gilles11-r/boutique) | Exercice académique : gestion d'une boutique (clients, employés, produits, achats) avec un diagramme de classes | Java · Maven |
 
-<!-- Ajoute ici d'autres projets (ex. ChainCacao, ton portfolio) en copiant une ligne du tableau -->
-
----
-
-## 📊 Statistiques GitHub
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Gilles11-r&show_icons=true&theme=tokyonight&hide_border=true&locale=fr" alt="Stats GitHub">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gilles11-r&layout=compact&theme=tokyonight&hide_border=true&locale=fr" alt="Langages les plus utilisés">
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Gilles11-r&locale=fr&mode=daily&theme=tokyonight&hide_border=true" alt="Streak de contributions">
-</p>
+> 📂 Retrouve tous mes dépôts sur [github.com/Gilles11-r?tab=repositories](https://github.com/Gilles11-r?tab=repositories).
 
 ---
 
-## 💭 Citation
+## 📫 Me contacter
 
-> *« Le code n'est pas seulement ce que nous écrivons, c'est l'empreinte que nous laissons dans le monde numérique. »*
+Ouvert aux échanges, aux collaborations et aux opportunités de stage.
+
+<p>
+  <a href="https://www.linkedin.com/in/gilles-prosper-hedeka-3077b2367"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:TON_EMAIL@exemple.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+
+---
 
 <p align="center">
   ⭐ Si un de mes projets vous plaît, n'hésitez pas à laisser une étoile !

@@ -58,12 +58,9 @@ Je suis **HEDEKA Koffi Gilles-Prosper**, étudiant en génie logiciel à l'**Éc
 ## 📊 Statistiques GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Gilles11-r&show_icons=true&theme=tokyonight&hide_border=true&locale=fr" alt="Stats GitHub">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gilles11-r&layout=compact&theme=tokyonight&hide_border=true&locale=fr" alt="Langages les plus utilisés">
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Gilles11-r&locale=fr&mode=daily&theme=tokyonight&hide_border=true" alt="Streak de contributions">
+  <img src="https://img.shields.io/github/followers/Gilles11-r?style=for-the-badge&logo=github&color=2E9EF7" alt="Followers">
+  <img src="https://img.shields.io/github/languages/top/Gilles11-r/NOM_DU_DEPOT?style=for-the-badge&color=2E9EF7" alt="Langage principal">
+  <img src="https://img.shields.io/github/last-commit/Gilles11-r/NOM_DU_DEPOT?style=for-the-badge&color=2E9EF7" alt="Dernier commit">
 </p>
 
 ---

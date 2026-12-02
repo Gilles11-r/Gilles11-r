@@ -48,10 +48,10 @@ Je suis **HEDEKA Koffi Gilles-Prosper**, étudiant en génie logiciel à l'**Éc
 
 | Projet | Description | Technologies |
 | --- | --- | --- |
-| [**My_Portofolio**](https://github.com/Gilles11-r/My_Portofolio) | Mon site portfolio personnel | HTML · CSS · JavaScript |
+| [**My_Portofolio**](https://gilles11-r.github.io/My_Portofolio/) | Mon site portfolio personnel | HTML · CSS · JavaScript |
 | [**Algoritmme_Merge_sort**](https://github.com/Gilles11-r/Algoritmme_Merge_sort) | Implémentation du tri fusion (Merge Sort), algorithme basé sur la stratégie « diviser pour régner » | JavaScript |
-| [**Calculatrice_JS**](https://github.com/Gilles11-r/Calculatrice_JS) | Calculatrice web interactive | HTML · CSS · JavaScript |
-| [**Resto**](https://github.com/Gilles11-r/Resto) | Projet web autour d'un restaurant | HTML · CSS |
+| [**Calculatrice_JS**](https://gilles11-r.github.io/Calculatrice_JS/) | Calculatrice web interactive | HTML · CSS · JavaScript |
+| [**Resto**](https://gilles11-r.github.io/Resto/) | Projet web autour d'un restaurant | HTML · CSS |
 | [**boutique**](https://github.com/Gilles11-r/boutique) | Exercice académique : gestion d'une boutique (clients, employés, produits, achats) avec un diagramme de classes | Java · Maven |
 
 > 📂 Retrouve tous mes dépôts sur [github.com/Gilles11-r?tab=repositories](https://github.com/Gilles11-r?tab=repositories).

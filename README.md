@@ -1,6 +1,6 @@
 <!-- Bannière Canva : exporte-la en PNG (1500 x 500 px conseillé) et place-la dans assets/banner.png -->
 <p align="center">
-  <img src="./banner.png" alt="Bannière de Gilles-Prosper HEDEKA" width="100%">
+  <img src="./assets/banner.png" alt="Bannière de Gilles-Prosper HEDEKA" width="100%">
 </p>
 
 <h1 align="center">Salut, je suis Gilles-Prosper 👋</h1>
